@@ -35,41 +35,104 @@ section for rules). To reflect their enormous wealth Marienburgers start off wit
 |Youngblood| x | x |   |   | x |
 
 ## Heroes
-The Captain starts with 20 experience.
+
+### The Captain 
+**60gc**
+Starts with 20 experience.
 
 | M| WS | BS | S| T| W| I| A| Ld| 
 |--| -- | -- |--|--|--|--|--|-- |
 | 4|  4 |  3 | 4| 3| 1| 4| 1| 8 | 
 
-Champions start with 8 experience.
+### Champions
+**35gc**
+Start with 8 experience.
 
 | M| WS | BS | S| T| W| I| A| Ld| 
 |--| -- | -- |--|--|--|--|--|-- |
 | 4|  4 |  4 | 3| 3| 1| 3| 1| 7 | 
 
-Youngbloods start with 0 experience.
+### Youngbloods 
+**15gc**
+Start with 0 experience.
 
 | M| WS | BS | S| T| W| I| A| Ld| 
 |--| -- | -- |--|--|--|--|--|-- |
 | 4|  2 |  2 | 3| 3| 1| 3| 1| 6 | 
 
 ## Henchmen
-Warriors start with 0 experience
+### Warriors 
+**25gc**
+Start with 0 experience
 | M| WS | BS | S| T| W| I| A| Ld| 
 |--| -- | -- |--|--|--|--|--|-- |
 | 4|  3 |  3 | 3| 3| 1| 3| 1| 7 | 
 
-Marksmen start with 0 experience
+### Marksmen 
+**25gc**
+Start with 0 experience
 | M| WS | BS | S| T| W| I| A| Ld| 
 |--| -- | -- |--|--|--|--|--|-- |
 | 4|  3 |  3 | 3| 3| 1| 3| 1| 7 | 
 
-Swordsmen start with 0 experience
+### Swordsmen 
+**35gc**
+Start with 0 experience
 | M| WS | BS | S| T| W| I| A| Ld| 
 |--| -- | -- |--|--|--|--|--|-- |
 | 4|  4 |  3 | 3| 3| 1| 3| 1| 7 | 
 
 ## Equipment List
 
+|**Hand-to-hand Combat Weapons**|cost|
+|-|-|
+|Dagger|1st free / 2gc|
+|Mace|3gc|
+|Hammer|3gc|
+|Axe| 5gc|
+|Sword|10gc|
+|Morning Star|15gc|
+|Double Handed Weapon|15gc|
+|Spear|10gc|
+|Halberd|10gc|
 
+|**Missile Weapons**|cost|
+|-|-|
+|Crossbow|25gc|
+|Pistol|15gc  (30gc / Brace)|
+|Dueling Pistol|25gc  (50gc / Brace)|
+|Bow| 10gc|
 
+|**Armour**|cost|
+|-|-|
+|Light Armour|20gc|
+|Heavy Armour|50gc|
+|Sheild|5gc|
+|Buckler| 5gc|
+|Helmet|10gc|
+
+## Marksmen Only
+
+|**Hand-to-hand Combat Weapons**|cost|
+|-|-|
+|Dagger|1st free / 2gc|
+|Mace|3gc|
+|Hammer|3gc|
+|Axe| 5gc|
+|Sword|10gc|
+
+|**Missile Weapons**|cost|
+|-|-|
+|Crossbow|25gc|
+|Pistol|15gc (30gc / Brace)|
+|Bow| 10gc|
+|Long Bow|15gc|
+|Blunderbuss|30gc|
+|Handgun|35gc|
+|Hunting Rifle|200gc|
+
+|**Armour**|cost|
+|-|-|
+|Light Armour|20gc|
+|Sheild|5gc|
+|Helmet|10gc|
