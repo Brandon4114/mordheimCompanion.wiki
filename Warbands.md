@@ -1,5 +1,7 @@
-#Starting a Warband
-
+# Starting a Warband
+Warbands are made up of Heroes and Henchmen
+Max Hero Exp: 90
+Max Henchman Exp: 14
 
 ## Mercenaries
 
