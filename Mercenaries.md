@@ -1,5 +1,7 @@
 # Mercenary Origin
 
+**MAC UNITS : 15**
+
 ## Rikeland
 Reikland Mercenaries are accustomed to the demands of military discipline and have a strongly developed loyalty between officers and men. To
 represent this, fighters may use their Captain’s Leadership if within 12" rather than the usual 6". A strong tradition of martial training is also
