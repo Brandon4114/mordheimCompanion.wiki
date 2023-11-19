@@ -38,6 +38,7 @@ section for rules). To reflect their enormous wealth Marienburgers start off wit
 
 ### The Captain 
 **60gc**
+
 Starts with 20 experience.
 
 | M| WS | BS | S| T| W| I| A| Ld| 
@@ -46,6 +47,7 @@ Starts with 20 experience.
 
 ### Champions
 **35gc**
+
 Start with 8 experience.
 
 | M| WS | BS | S| T| W| I| A| Ld| 
@@ -54,6 +56,7 @@ Start with 8 experience.
 
 ### Youngbloods 
 **15gc**
+
 Start with 0 experience.
 
 | M| WS | BS | S| T| W| I| A| Ld| 
@@ -63,6 +66,7 @@ Start with 0 experience.
 ## Henchmen
 ### Warriors 
 **25gc**
+
 Start with 0 experience
 | M| WS | BS | S| T| W| I| A| Ld| 
 |--| -- | -- |--|--|--|--|--|-- |
@@ -70,6 +74,7 @@ Start with 0 experience
 
 ### Marksmen 
 **25gc**
+
 Start with 0 experience
 | M| WS | BS | S| T| W| I| A| Ld| 
 |--| -- | -- |--|--|--|--|--|-- |
@@ -77,6 +82,7 @@ Start with 0 experience
 
 ### Swordsmen 
 **35gc**
+
 Start with 0 experience
 | M| WS | BS | S| T| W| I| A| Ld| 
 |--| -- | -- |--|--|--|--|--|-- |
