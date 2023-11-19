@@ -1,6 +1,6 @@
 # Mercenary Origin
 
-**MAC UNITS : 15**
+**MAX UNITS : 15**
 
 ## Rikeland
 Reikland Mercenaries are accustomed to the demands of military discipline and have a strongly developed loyalty between officers and men. To
